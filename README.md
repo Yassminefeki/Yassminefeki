@@ -1,155 +1,110 @@
 <div align="center">
 
-# Yassmine Feki
-
-### *"Every pipeline is a small rebellion against entropy it never wins, it only negotiates."*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=1B6CA8&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Yassmine+%F0%9F%91%8B;Data+Engineering+Student;Full-Stack+%2B+Cloud+%2B+DevOps;Building+pipelines+%26+products" alt="Typing SVG" />
 
 </div>
 
-<br>
+<h1 align="center">Yassmine Feki</h1>
+<p align="center">
+Data Engineer in training · Full-Stack Developer · Cloud & DevOps enthusiast<br/>
+Sfax, Tunisia 🇹🇳 · Open to freelance & remote collaboration
+</p>
 
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3500&pause=1200&color=8A2BE2&center=true&vCenter=true&width=700&lines=Data+Engineering+Student;Turning+noise+into+signal%2C+chaos+into+order;Sfax%2C+Tunisia+%F0%9F%8C%8D" alt="Typing SVG" />
-</div>
+<p align="center">
+  <a href="mailto:yesminefk@gmail.com"><img src="https://img.shields.io/badge/Email-yesminefk%40gmail.com-1B6CA8?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/yassmine-feki"><img src="https://img.shields.io/badge/LinkedIn-yassmine--feki-0077B5?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.behance.net/yesminefeki"><img src="https://img.shields.io/badge/Behance-yesminefeki-1769FF?style=flat-square&logo=behance&logoColor=white"/></a>
+</p>
 
-<br>
+---
 
-## On What I Do
+### About Me
 
-I design scalable data systems while dealing with deeper questions of power, memory, control, and the fragile nature of order in a chaotic world.
+- 🎓 Studying **Data Engineering** at the Faculty of Sciences of Sfax (previously an Integrated Preparatory Cycle in Computer Science)
+- ☁️ Holder of **5 Oracle Cloud Infrastructure certifications** (Data Science Professional, AI Vector Search Professional, AI Foundations, Data Platform Foundations, OCI Foundations)
+- 🛠️ Comfortable across the stack: **ETL/ELT pipelines, event-driven data systems, full-stack web apps, and DevOps infrastructure**
+- 🏆 Built award-winning projects at national hackathons (Ecowave 2, TSYP) spanning IoT, water resource management, and smart irrigation
+- 🧩 Also into **on-device AI, computer vision, and accessibility tech** — I like building things that help people who are usually left out of "smart" systems
+- 🎨 Outside of code: music, art, and history — check my design work on [Behance](https://www.behance.net/yesminefeki)
+- 💼 Currently a **CI/CD Intern at KPIT**, and open to long-term freelance / remote software engineering work
 
-I work on pipelines and infrastructure that transform noise into signal, as a data engineering student. How much of what we build just reflects the same bureaucracies we're trying to escape? The technical work is precise, yet it constantly collides with its own philosophical implications.
+---
 
-I often swing between sharp focus and uncontrolled waves of thought. Some days the architecture is exactly right. Others feel like descending through layers of complexity that refuse to simplify. Data governance reminds me of Kafka — and when systems start revealing their own contradictions, I go back to Nietzsche.
+### Tech Stack
 
-The repositories below hold these tensions and experiments. Feel *"free"* to explore them.
+**Data & Cloud**
+<p>
+<img src="https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white"/>
+<img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+</p>
 
-<br>
+**DevOps & Infrastructure**
+<p>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker_Swarm-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/NGINX-009639?style=flat-square&logo=nginx&logoColor=white"/>
+<img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white"/>
+<img src="https://img.shields.io/badge/VirtualBox-183A61?style=flat-square&logo=virtualbox&logoColor=white"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/>
+</p>
 
-## Currently
-
-Interning at **Novagate**, working on a multi-tenant SaaS platform for Go-To-Market automation — infrastructure provisioning, prospect intelligence, multichannel outreach, and content generation. My focus: full-stack development, third-party API integration, and the orchestration layer holding it all together.
-
-<br>
-
-## Technical Focus
-
-**Languages**
-`Python` `SQL` `Java` `JavaScript` `PL/SQL` `C/C++` `PHP`
-
-**Data Engineering**
-`ETL / ELT` `Data Warehousing` `Azure` `Oracle Cloud Infrastructure`
-
-**Infrastructure**
-`Docker` `Docker Swarm` `Git`
+**Languages & Frameworks**
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white"/>
+<img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white"/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white"/>
+</p>
 
 **Databases**
-`MySQL` `Oracle DB`
+<p>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Oracle_DB-F80000?style=flat-square&logo=oracle&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
+</p>
 
-**Broader Experience**
-`Angular` `NestJS` `Computer Vision` `LSTM` `Selenium` `Raspberry Pi`
+---
 
-<div align="center">
+### Featured Projects
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=flat-square&logo=java&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/-Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Oracle](https://img.shields.io/badge/-Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
-![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+| Project | Description | Stack |
+|---|---|---|
+| 🌊 **[WaterTN](https://github.com/Yassminefeki)** | National water resource management system for Tunisia · **1st Place — Ecowave 2 Hackathon** | Azure · IoT · Satellite Imagery |
+| 🎙️ **DataBot** | Event-driven pipeline turning Telegram voice messages into searchable, indexed text | Kafka · Whisper ASR · Elasticsearch · MinIO |
+| 📊 **[Education Data Warehouse & ETL](https://github.com/Yassminefeki/Education_ETL_Pipeline)** | ETL pipeline aggregating World Bank, web-scraped, and Kaggle education data into a Star Schema Data Warehouse | Python · SQL · Azure |
+| 🖥️ **Distributed Infrastructure Lab** | Multi-datacenter virtual lab with routed networking, DNS, and a Docker Swarm cluster behind an Nginx reverse proxy | Docker Swarm · Tailscale · Nginx · dnsmasq |
+| ♿ **MAAK** | On-device AI accessibility platform for citizens with disabilities — AR navigation, OCR form automation, predictive analytics | Computer Vision · AR · OCR |
+| 💧 **Zituni Smart Irrigation** | IoT irrigation system with LSTM weather prediction on Raspberry Pi · **2nd Place — IAS Challenge TSYP 11** | Raspberry Pi · IoT · LSTM |
+| 📱 **[D17 Mobile App QA](https://github.com/Yassminefeki/D17Testing)** | AI-supported automated testing pipeline for the Tunisian Post mobile app | Selenium · AI Testing |
 
-</div>
+---
 
-<br>
+### Certifications
 
-## Certifications — Oracle Cloud (2025)
+`OCI 2025 – Data Science Professional` · `OCI AI Vector Search Professional` · `OCI Data Platform Foundations Associate` · `OCI AI Foundations Associate` · `OCI Foundations Associate`
 
-- Oracle Cloud Infrastructure 2025 — Data Science Professional
-- Oracle AI Vector Search Certified Professional
-- Oracle Data Platform 2025 Foundations Associate
-- Oracle Cloud Infrastructure 2025 — AI Foundations Associate
-- Oracle Cloud Infrastructure 2025 Foundations Associate
+### Awards & Leadership
 
-<br>
+🥇 1st Place — Ecowave 2 Hackathon &nbsp;·&nbsp; 🥈 2nd Place — IAS Challenge TSYP 11 &nbsp;·&nbsp; 🥉 3rd Place — CS Challenge TSYP 13
 
-## Repositories Worth Exploring
+IEEE FSS Webmaster (2025) · CAS Vice-Chair (2024) · Judge, WRO Tunisia 2025 · GDSC Member · Competitive Programming Club
 
-**WaterTN** — *1st Place, Ecowave 2 Hackathon*
-An intelligent water resource management system for Tunisia — satellite imagery, IoT sensors, and Azure cloud, built to turn reactive management into a proactive one.
-
-**Education Data Warehouse & ETL**
-An ETL pipeline aggregating multi-source education data (World Bank API, web scraping, Kaggle) into a Star Schema Data Warehouse, deployed on Azure.
-
-**MAAK**
-On-device AI, computer vision, AR navigation, and intelligent OCR — rethinking administrative accessibility for citizens with disabilities.
-
-**Zituni Smart Irrigation** — *2nd Place, IAS Challenge TSYP 11*
-Smart irrigation system with LSTM-based weather prediction, controlled via Raspberry Pi.
-
-**D17 Mobile App — QA Automation**
-An AI-supported automated testing pipeline for the Tunisian Post mobile application, built with Selenium.
-
-**Alice in Wonderland Game**
-Because even an engineer needs to fall down a rabbit hole once in a while.
-
-<br>
-
-## Experience
-
-**Novagate** — Full-Stack 
-Full-stack development, API integration, and orchestration for a multi-tenant GTM SaaS platform.
-
-**Djagora** — Software Development Intern *(Jun–Aug 2025)*
-Full-stack sports monitoring web app for people with disabilities (Angular + NestJS); motion tracking via computer vision.
-
-**DKsoft** — Web Development Intern *(Jun 2024)*
-Built a WordPress site for a smart irrigation system, highlighting sustainable agriculture.
-
-<br>
-
-## Awards & Involvement
-
-🥇 1st Place — Ecowave 2 &nbsp;·&nbsp; 🥈 2nd Place — IAS Challenge TSYP 11 &nbsp;·&nbsp; 🥉 3rd Place — CS Challenge TSYP 13
-
-IEEE FSS Webmaster (2025) &nbsp;·&nbsp; CAS Vice-Chair (2024) &nbsp;·&nbsp; Judge, WRO Tunisia 2025 &nbsp;·&nbsp; GDSC Member &nbsp;·&nbsp; Competitive Programming Club Member
-
-<br>
-
-## Languages
-
-`Arabic` — Native &nbsp;|&nbsp; `English` — Fluent &nbsp;|&nbsp; `French` — Fluent (TCF B2)
-
-<br>
-
-## Activity
+---
 
 <div align="center">
 
-![Yassmine's GitHub stats](https://github-readme-stats.vercel.app/api?username=Yassminefeki&show_icons=true&theme=radical&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Yassminefeki&show_icons=true&theme=default&hide_border=true&title_color=1B6CA8&icon_color=1B6CA8" alt="Yassmine's GitHub stats" height="165"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yassminefeki&theme=default&hide_border=true&ring=1B6CA8&fire=1B6CA8" alt="GitHub streak" height="165"/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Yassminefeki&theme=radical&hide_border=true)
+<br/>
 
-</div>
-
-<br>
-
-## Get in Touch
-
-If you work on data infrastructure, or want to talk about the ideas behind the systems — reach out.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/yassmine-feki)
-[![Gmail](https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:yesminefk@gmail.com)
-
-</div>
-
-<br>
-
-<div align="center">
-
-*Music. Art. History... because an engineer who stops marveling is just another machine.*
+💬 **Open to internships, freelance work, and collaborations in Data Engineering, Cloud, or DevOps.**
+📫 Reach me at [yesminefk@gmail.com](mailto:yesminefk@gmail.com)
 
 </div>
