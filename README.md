@@ -76,10 +76,10 @@ Sfax, Tunisia 🇹🇳 · Open to freelance & remote collaboration
 | Project | Description | Stack |
 |---|---|---|
 | 🌊 **[WaterTN](https://github.com/Yassminefeki)** | National water resource management system for Tunisia · **1st Place — Ecowave 2 Hackathon** | Azure · IoT · Satellite Imagery |
-| 🎙️ **DataBot** | Event-driven pipeline turning Telegram voice messages into searchable, indexed text | Kafka · Whisper ASR · Elasticsearch · MinIO |
+| 🎙️ **[DataBot](https://github.com/Yassminefeki/event-driven-voice-pipeline)** | Event-driven pipeline turning Telegram voice messages into searchable, indexed text | Kafka · Whisper ASR · Elasticsearch · MinIO |
 | 📊 **[Education Data Warehouse & ETL](https://github.com/Yassminefeki/Education_ETL_Pipeline)** | ETL pipeline aggregating World Bank, web-scraped, and Kaggle education data into a Star Schema Data Warehouse | Python · SQL · Azure |
 | 🖥️ **Distributed Infrastructure Lab** | Multi-datacenter virtual lab with routed networking, DNS, and a Docker Swarm cluster behind an Nginx reverse proxy | Docker Swarm · Tailscale · Nginx · dnsmasq |
-| ♿ **MAAK** | On-device AI accessibility platform for citizens with disabilities — AR navigation, OCR form automation, predictive analytics | Computer Vision · AR · OCR |
+| ♿ **[MAAK](https://github.com/Yassminefeki/Maak-App)** | On-device AI accessibility platform for citizens with disabilities — AR navigation, OCR form automation, predictive analytics | Computer Vision · AR · OCR |
 | 💧 **Zituni Smart Irrigation** | IoT irrigation system with LSTM weather prediction on Raspberry Pi · **2nd Place — IAS Challenge TSYP 11** | Raspberry Pi · IoT · LSTM |
 | 📱 **[D17 Mobile App QA](https://github.com/Yassminefeki/D17Testing)** | AI-supported automated testing pipeline for the Tunisian Post mobile app | Selenium · AI Testing |
 
@@ -96,13 +96,6 @@ Sfax, Tunisia 🇹🇳 · Open to freelance & remote collaboration
 IEEE FSS Webmaster (2025) · CAS Vice-Chair (2024) · Judge, WRO Tunisia 2025 · GDSC Member · Competitive Programming Club
 
 ---
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Yassminefeki&show_icons=true&theme=default&hide_border=true&title_color=1B6CA8&icon_color=1B6CA8" alt="Yassmine's GitHub stats" height="165"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Yassminefeki&theme=default&hide_border=true&ring=1B6CA8&fire=1B6CA8" alt="GitHub streak" height="165"/>
-
-<br/>
 
 💬 **Open to internships, freelance work, and collaborations in Data Engineering, Cloud, or DevOps.**
 📫 Reach me at [yesminefk@gmail.com](mailto:yesminefk@gmail.com)
