@@ -48,11 +48,6 @@
   <img src="./assets/projects/kpit.svg" width="49%" alt="KPIT Command Center: native Android engine with CI/CD"/>
 </p>
 
-<p align="center">
-  <img src="./assets/projects/infralab.svg" width="49%" alt="Distributed Infrastructure Lab: two datacenters, one Docker Swarm"/>
-  <img src="./assets/projects/bloom.svg" width="49%" alt="Bloom: habit tracker deployed to AKS"/>
-</p>
-
 <details>
 <summary><b>✳︎ More builds</b></summary>
 <br/>
