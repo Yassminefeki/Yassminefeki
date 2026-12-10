@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-label="Brain Tumor MLOps: From notebook to deployed API">
+<defs>
+<radialGradient id="glow" cx="100%" cy="100%" r="80%">
+<stop offset="0%" stop-color="#9AAB84" stop-opacity="0.42"/>
+<stop offset="100%" stop-color="#9AAB84" stop-opacity="0"/></radialGradient>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0%" stop-color="#3A3A36"/><stop offset="100%" stop-color="#9AAB84"/></linearGradient>
+<style>
+.t{font-family:Montserrat, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;}
+.spin{animation:spin 40s linear infinite;transform-box:fill-box;transform-origin:center;}
+.arrow{animation:nudge 2.6s ease-in-out infinite;}
+@keyframes spin{to{transform:rotate(360deg);}}
+@keyframes nudge{0%,100%{transform:translate(0,0);}50%{transform:translate(3px,-3px);}}
+</style></defs>
+<rect x="1.5" y="1.5" width="797" height="467" rx="36" fill="#111111" stroke="url(#edge)" stroke-width="3"/>
+<rect x="1.5" y="1.5" width="797" height="467" rx="36" fill="url(#glow)"/>
+<g class="spin" transform="translate(680 150)" stroke="#1F211D" stroke-width="16" stroke-linecap="round"><line x1="-86" y1="0" x2="86" y2="0"/><line x1="0" y1="-86" x2="0" y2="86"/><line x1="-61.919999999999995" y1="-61.919999999999995" x2="61.919999999999995" y2="61.919999999999995"/><line x1="-61.919999999999995" y1="61.919999999999995" x2="61.919999999999995" y2="-61.919999999999995"/></g>
+<rect x="40" y="36" width="217" height="36" rx="18" fill="#C9D3B8"/>
+<text x="149" y="59" class="t" font-size="13" font-weight="700" letter-spacing="1.5" fill="#111111" text-anchor="middle">MLOPS · DEPLOYMENT</text>
+<circle cx="738" cy="54" r="24" fill="#F4F3EC"/>
+<g class="arrow"><path d="M730 62 L746 46 M734 46 L746 46 L746 58" stroke="#111111" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="40" y="132" class="t" font-size="42" font-weight="700" fill="#F4F3EC">Brain Tumor MLOps</text>
+<text x="40" y="166" class="t" font-size="20" font-style="italic" fill="#C9D3B8">From notebook to deployed API</text>
+<text x="40" y="210" class="t" font-size="17.5" fill="#B9BBB0">Multiclass MRI classification (meningioma, glioma, pituitary)</text>
+<text x="40" y="238" class="t" font-size="17.5" fill="#B9BBB0">with patient-level splits to avoid leakage, MLflow tracking,</text>
+<text x="40" y="266" class="t" font-size="17.5" fill="#B9BBB0">explainability and a containerised FastAPI inference service.</text>
+<rect x="40" y="298" width="230" height="84" rx="22" fill="#1B1C19" stroke="#2F322B" stroke-width="2"/>
+<text x="62" y="338" class="t" font-size="30" font-weight="700" fill="#C9D3B8">3</text>
+<text x="62" y="364" class="t" font-size="15" fill="#9A9C92">tumour classes</text>
+<rect x="286" y="298" width="230" height="84" rx="22" fill="#1B1C19" stroke="#2F322B" stroke-width="2"/>
+<text x="308" y="338" class="t" font-size="30" font-weight="700" fill="#C9D3B8">MLflow</text>
+<text x="308" y="364" class="t" font-size="15" fill="#9A9C92">tracked runs</text>
+<rect x="532" y="298" width="230" height="84" rx="22" fill="#1B1C19" stroke="#2F322B" stroke-width="2"/>
+<text x="554" y="338" class="t" font-size="30" font-weight="700" fill="#C9D3B8">API</text>
+<text x="554" y="364" class="t" font-size="15" fill="#9A9C92">served in Docker</text>
+<rect x="40" y="406" width="94" height="36" rx="18" fill="none" stroke="#45483F" stroke-width="2"/>
+<text x="87" y="430" class="t" font-size="15.5" fill="#E9ECE1" text-anchor="middle">PyTorch</text>
+<rect x="144" y="406" width="86" height="36" rx="18" fill="none" stroke="#45483F" stroke-width="2"/>
+<text x="187" y="430" class="t" font-size="15.5" fill="#E9ECE1" text-anchor="middle">MLflow</text>
+<rect x="240" y="406" width="94" height="36" rx="18" fill="none" stroke="#45483F" stroke-width="2"/>
+<text x="287" y="430" class="t" font-size="15.5" fill="#E9ECE1" text-anchor="middle">FastAPI</text>
+<rect x="344" y="406" width="86" height="36" rx="18" fill="none" stroke="#45483F" stroke-width="2"/>
+<text x="387" y="430" class="t" font-size="15.5" fill="#E9ECE1" text-anchor="middle">Docker</text>
+</svg>

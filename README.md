@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&pause=1100&color=C9D3B8&center=true&vCenter=true&width=720&lines=Cloud+%E2%9C%B3+DevOps+%E2%9C%B3+Distributed+Systems;I+turn+YAML+into+running+infrastructure;Terraform+%C2%B7+Pulumi+%C2%B7+Ansible+%C2%B7+Docker+%C2%B7+K8s;Kafka+pipelines+that+survive+failure;1st+place+%E2%80%94+CSTAM+FelCloud+Challenge;Open+to+Cloud+%2F+DevOps+internships" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=600&size=22&pause=1100&color=C9D3B8&center=true&vCenter=true&width=720&lines=Cloud+%E2%9C%B3+DevOps+%E2%9C%B3+Distributed+Systems;Terraform+%C2%B7+Pulumi+%C2%B7+Ansible+%C2%B7+Docker+%C2%B7+K8s;Open+to+Cloud+%2F+DevOps+internships" alt="typing"/>
 </p>
 
 <p align="center">
@@ -33,62 +33,32 @@
 <!-- ═══════════════════════════════  PROJECTS  ═══════════════════════════════ -->
 <h2>✳︎ Featured work</h2>
 
-### [FelCloud — Resilient IP Gateway](https://github.com/Yassminefeki/Resilient-IP-Gateway-and-Multi-Tenant-Routing)
-<img src="https://img.shields.io/badge/✳_1st_place-CSTAM_FelCloud_challenge-111111?style=for-the-badge&labelColor=C9D3B8"/>
+<p align="center">
+  <a href="https://github.com/Yassminefeki/Resilient-IP-Gateway-and-Multi-Tenant-Routing"><img src="./assets/projects/felcloud.svg" width="49%" alt="FelCloud: resilient IP gateway and multi-tenant routing, 1st place CSTAM"/></a>
+  <a href="https://github.com/Yassminefeki/zerotrust-cloud"><img src="./assets/projects/zerotrust.svg" width="49%" alt="ZeroTrust Cloud: zero-trust mini-cloud on one laptop"/></a>
+</p>
 
-Two gateways sharing a **Keepalived virtual IP**, **HAProxy** host-based routing to isolated tenant sandboxes, three segregated networks. A **Go control plane** manages IPs (allocate → release → quarantine → reclaim), runs health checks and ships validated config generations with **automatic rollback**.
+<p align="center">
+  <a href="https://github.com/Yassminefeki/event-driven-voice-pipeline"><img src="./assets/projects/databot.svg" width="49%" alt="DataBot: fault-tolerant Kafka voice pipeline"/></a>
+  <a href="https://github.com/Yassminefeki/sentinel-observability"><img src="./assets/projects/sentinel.svg" width="49%" alt="Sentinel: polyglot NoSQL observability"/></a>
+</p>
 
-*Go ✳︎ Pulumi ✳︎ Ansible ✳︎ HAProxy ✳︎ Keepalived ✳︎ OpenStack*
+<p align="center">
+  <a href="https://github.com/Yassminefeki/brain-tumor-mlops"><img src="./assets/projects/mlops.svg" width="49%" alt="Brain Tumor MLOps: from notebook to deployed API"/></a>
+  <img src="./assets/projects/kpit.svg" width="49%" alt="KPIT Command Center: native Android engine with CI/CD"/>
+</p>
 
-### [ZeroTrust Cloud](https://github.com/Yassminefeki/zerotrust-cloud)
-<img src="https://img.shields.io/badge/✳-a_zero--trust_cloud_on_one_laptop-111111?style=for-the-badge&labelColor=C9D3B8"/>
-
-**6 KVM VMs** (gateway, frontend, 2 services, PostgreSQL, CA) generated from a **single policy.yaml**. Default-drop nftables, **SPIFFE identities**, mTLS on every hop, live certificate revocation, plus an attack catalogue and audit trail.
-
-*KVM ✳︎ Terraform ✳︎ Ansible ✳︎ WireGuard ✳︎ nftables ✳︎ step-ca*
-
-### [DataBot — Fault-Tolerant Voice Pipeline](https://github.com/Yassminefeki/event-driven-voice-pipeline)
-<img src="https://img.shields.io/badge/✳-zero_lost_messages-111111?style=for-the-badge&labelColor=C9D3B8"/>
-
-**3-broker Kafka KRaft** cluster with Kafka Connect (S3 + Elasticsearch sinks), retries, exponential backoff, manual offsets and **DLQ** handling. The message ID is both the Kafka key and the Elasticsearch document ID, giving per-message ordering and **idempotent upserts**. Deployed across VMs with Ansible and systemd.
-
-*Kafka ✳︎ MinIO ✳︎ Elasticsearch ✳︎ Whisper ✳︎ Docker ✳︎ Ansible*
-
-### [Sentinel — Polyglot NoSQL Observability](https://github.com/Yassminefeki/sentinel-observability)
-<img src="https://img.shields.io/badge/✳-telemetry_in,_incidents_out-111111?style=for-the-badge&labelColor=C9D3B8"/>
-
-**OpenTelemetry** traces streamed through Kafka into MongoDB, Redis, Neo4j and Elasticsearch, load-tested with **k6**. Z-score anomaly detection, AI-assisted incident reports, and a comparative study of NoSQL data models.
-
-*OpenTelemetry ✳︎ Kafka ✳︎ MongoDB ✳︎ Redis ✳︎ Neo4j ✳︎ k6*
-
-### [Brain Tumor MLOps](https://github.com/Yassminefeki/brain-tumor-mlops)
-<img src="https://img.shields.io/badge/✳-from_notebook_to_deployed_API-111111?style=for-the-badge&labelColor=C9D3B8"/>
-
-Multiclass MRI classification (meningioma, glioma, pituitary) built as a full **MLOps workflow**: patient-level splits to avoid data leakage, **MLflow** experiment tracking, explainability, and a **containerised FastAPI** service for inference.
-
-*PyTorch ✳︎ MLflow ✳︎ FastAPI ✳︎ Docker*
-
-### KPIT Command Center
-<img src="https://img.shields.io/badge/✳-native_engine,_automated_pipeline-111111?style=for-the-badge&labelColor=C9D3B8"/>
-
-Hybrid Android app with a **C++ engine over JNI** and a full **CI/CD pipeline**: build, tests, coverage, static analysis, security scanning and Docker packaging on every push.
-
-*C++ ✳︎ Kotlin ✳︎ Gradle ✳︎ CMake ✳︎ GitHub Actions ✳︎ Clang-Tidy*
-
-### Distributed Infrastructure Lab
-<img src="https://img.shields.io/badge/✳-two_datacenters,_one_swarm-111111?style=for-the-badge&labelColor=C9D3B8"/>
-
-Static IPs with netplan, **Tailscale** cross-site routing, dnsmasq DNS, a **Docker Swarm** stack (MySQL, phpMyAdmin, Apache) behind an **Nginx** reverse proxy.
-
-*Docker Swarm ✳︎ Ansible ✳︎ Nginx ✳︎ Tailscale ✳︎ dnsmasq*
+<p align="center">
+  <img src="./assets/projects/infralab.svg" width="49%" alt="Distributed Infrastructure Lab: two datacenters, one Docker Swarm"/>
+  <img src="./assets/projects/bloom.svg" width="49%" alt="Bloom: habit tracker deployed to AKS"/>
+</p>
 
 <details>
 <summary><b>✳︎ More builds</b></summary>
 <br/>
 
-- **Bloom** · REST habit-tracking service with OpenAPI and pytest, containerised and deployed to **AKS**
 - **NetGraph** · dependency mapping and impact analysis with idempotent ingestion (Neo4j, MongoDB, FastAPI, React)
-- **WaterTN** · national water-management platform on Azure · ✳︎ **1st place, Ecowave 2 Hackathon**
+- **[WaterTN](https://github.com/Yassminefeki/waterTN)** · national water-management platform on Azure · ✳︎ **1st place, Ecowave 2 Hackathon**
 - **Zituni Smart Irrigation** · LSTM forecasting switches saline/fresh water to protect the soil · ✳︎ **2nd place, IAS Challenge TSYP 11**
 - **[Education DWH & ETL](https://github.com/Yassminefeki/Education_ETL_Pipeline)** · World Bank API, scraping and Kaggle into a star-schema warehouse
 - **[MAAK](https://github.com/Yassminefeki/Maak-App)** · on-device AI accessibility platform: AR navigation, OCR form automation
